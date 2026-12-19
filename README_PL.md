@@ -6,13 +6,17 @@
 
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white)](#wymagania)
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?logo=powershell&logoColor=white)](#wymagania)
-[![WinUI 3](https://img.shields.io/badge/GUI-WinUI%203-6B4FBB)](https://github.com/aurenhexliner/WIN11_SYSTEM_CLEANER_V3/releases/latest)
+[![WinUI 3](https://img.shields.io/badge/GUI-WinUI%203-6B4FBB)](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/latest)
 [![Licencja](https://img.shields.io/badge/Licencja-GPL--3.0-2EA44F)](LICENSE)
 [![English](https://img.shields.io/badge/Language-English%20version-6B7280)](README.md)
 
+**BETA 3.49 — wersja testowa** · [Pobierz GUI EXE](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/download/v3.49.0-beta.1/Win11JunkFileRemovalGui.exe) · [Pobierz skrypt PowerShell](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/download/v3.49.0-beta.1/WIN11_SYSTEM_CLEANER.ps1) · [README po polsku](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/download/v3.49.0-beta.1/README_PL.md) · [English README](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/download/v3.49.0-beta.1/README.md)
+
+Wersja stabilna: [v3.1.0](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/tag/v3.1.0). Jej opis i linki do pobrania znajdują się poniżej.
+
 **Wybierz potrzebne operacje. Uważnie czytaj monity. Zachowaj szczegółowy log sesji.**
 
-[Pobierz najnowsze GUI](https://github.com/aurenhexliner/WIN11_SYSTEM_CLEANER_V3/releases/latest) · [Samodzielny skrypt PowerShell](WIN11_SYSTEM_CLEANER.ps1) · [English](README.md)
+[Pobierz najnowsze GUI](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/latest) · [Samodzielny skrypt PowerShell](WIN11_SYSTEM_CLEANER.ps1) · [English](README.md)
 
 </div>
 
@@ -28,7 +32,7 @@ Narzędzie skupia się na plikach tymczasowych Windows i aplikacji. **Nie** czy�
 
 | | GUI (zalecane) | Skrypt PowerShell |
 |---|---|---|
-| **Pobieranie** | [Najnowsze wydanie](https://github.com/aurenhexliner/WIN11_SYSTEM_CLEANER_V3/releases/latest) → `Win11JunkFileRemovalGui.exe` | [`WIN11_SYSTEM_CLEANER.ps1`](WIN11_SYSTEM_CLEANER.ps1) |
+| **Pobieranie** | [Najnowsze wydanie](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/latest) → `Win11JunkFileRemovalGui.exe` | [`WIN11_SYSTEM_CLEANER.ps1`](WIN11_SYSTEM_CLEANER.ps1) |
 | **Interfejs** | WinUI 3; polski i angielski; wybór wyglądu | Menu konsolowe; język zależny od ustawień Windows |
 | **Najważniejsze funkcje** | Postęp na żywo, wybór punktów przywracania, podsumowanie i wykres, log sesji i eksport | Wybór operacji i monity w konsoli |
 | **Wymagania środowiska** | Samodzielna aplikacja; bez osobnej instalacji .NET | Windows PowerShell 5.1 lub PowerShell 7.x |
@@ -50,7 +54,7 @@ Liczba plików i odzyskane miejsce zależą od wybranych operacji. Niektóre nar
 
 ## Szybki start GUI
 
-1. Otwórz [Wydania](https://github.com/aurenhexliner/WIN11_SYSTEM_CLEANER_V3/releases/latest) i pobierz `Win11JunkFileRemovalGui.exe`.
+1. Otwórz [Wydania](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/latest) i pobierz `Win11JunkFileRemovalGui.exe`.
 2. Uruchom plik. Zaakceptuj monit UAC, jeśli Windows poprosi o uprawnienia administratora.
 3. Zaznacz operacje i kliknij **Uruchom**. Przed potwierdzeniem przeczytaj monity dotyczące poszczególnych działań.
 4. Obserwuj postęp i komunikaty. Jeśli Oczyszczanie dysku czeka na reakcję, przełącz się na jego okno z paska zadań. Nie zamykaj programu czyszczącego, dopóki operacja się nie zakończy.
@@ -101,7 +105,7 @@ Skrypt konsolowy wybiera polski lub angielski na podstawie ustawień regionalnyc
 | [`README.md`](README.md) | Angielski opis projektu. |
 | [`README_PL.md`](README_PL.md) | Polski opis projektu. |
 | [`LICENSE`](LICENSE) | GNU General Public License v3.0. |
-| [Wydania](https://github.com/aurenhexliner/WIN11_SYSTEM_CLEANER_V3/releases) | GUI, skrypt, sumy kontrolne i opisy wydań. |
+| [Wydania](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases) | GUI, skrypt, sumy kontrolne i opisy wydań. |
 
 ## Weryfikacja pobranych plików
 
