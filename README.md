@@ -6,13 +6,17 @@
 
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white)](#requirements)
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?logo=powershell&logoColor=white)](#requirements)
-[![WinUI 3](https://img.shields.io/badge/GUI-WinUI%203-6B4FBB)](https://github.com/aurenhexliner/WIN11_SYSTEM_CLEANER_V3/releases/latest)
+[![WinUI 3](https://img.shields.io/badge/GUI-WinUI%203-6B4FBB)](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/latest)
 [![License](https://img.shields.io/badge/License-GPL--3.0-2EA44F)](LICENSE)
 [![Polski](https://img.shields.io/badge/Language-Polski%20version-6B7280)](README_PL.md)
 
+**BETA 3.49 — test version** · [Download GUI EXE](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/download/v3.49.0-beta.1/Win11JunkFileRemovalGui.exe) · [Download PowerShell script](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/download/v3.49.0-beta.1/WIN11_SYSTEM_CLEANER.ps1) · [English README](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/download/v3.49.0-beta.1/README.md) · [Polski README](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/download/v3.49.0-beta.1/README_PL.md)
+
+Stable release: [v3.1.0](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/tag/v3.1.0). Its guide and download links are below.
+
 **Choose the operations you need. Review prompts carefully. Keep a detailed session log.**
 
-[Download the latest GUI](https://github.com/aurenhexliner/WIN11_SYSTEM_CLEANER_V3/releases/latest) · [Standalone PowerShell script](WIN11_SYSTEM_CLEANER.ps1) · [Polski](README_PL.md)
+[Download the latest GUI](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/latest) · [Standalone PowerShell script](WIN11_SYSTEM_CLEANER.ps1) · [Polski](README_PL.md)
 
 </div>
 
@@ -28,7 +32,7 @@ The tool focuses on Windows and application temporary data. It does **not** targ
 
 | | GUI (recommended) | PowerShell script |
 |---|---|---|
-| **Download** | [Latest release](https://github.com/aurenhexliner/WIN11_SYSTEM_CLEANER_V3/releases/latest) → `Win11JunkFileRemovalGui.exe` | [`WIN11_SYSTEM_CLEANER.ps1`](WIN11_SYSTEM_CLEANER.ps1) |
+| **Download** | [Latest release](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/latest) → `Win11JunkFileRemovalGui.exe` | [`WIN11_SYSTEM_CLEANER.ps1`](WIN11_SYSTEM_CLEANER.ps1) |
 | **Interface** | WinUI 3; English and Polish; appearance options | Interactive console menu; language follows Windows locale |
 | **Highlights** | Live progress, restore-point selection, cleanup summary and chart, session log and export | Select operations and follow prompts in the console |
 | **Runtime** | Self-contained; no separate .NET install | Windows PowerShell 5.1 or PowerShell 7.x |
@@ -50,7 +54,7 @@ File counts and recovered-space totals vary by operation. Some Windows tools do 
 
 ## GUI quick start
 
-1. Download `Win11JunkFileRemovalGui.exe` from [Releases](https://github.com/aurenhexliner/WIN11_SYSTEM_CLEANER_V3/releases/latest).
+1. Download `Win11JunkFileRemovalGui.exe` from [Releases](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases/latest).
 2. Run it and approve the UAC prompt if Windows requests administrator access.
 3. Select cleanup operations and click **Run**. Read operation-specific prompts before confirming.
 4. Follow progress and activity messages. If Disk Cleanup waits for attention, switch to its window from the taskbar. Keep the cleaner open until the operation completes.
@@ -101,7 +105,7 @@ The console script selects Polish or English from the Windows locale. The GUI ha
 | [`README.md`](README.md) | English project guide. |
 | [`README_PL.md`](README_PL.md) | Polish project guide. |
 | [`LICENSE`](LICENSE) | GNU General Public License v3.0. |
-| [Releases](https://github.com/aurenhexliner/WIN11_SYSTEM_CLEANER_V3/releases) | GUI, standalone script, checksums, and release notes. |
+| [Releases](https://github.com/vexoline/WIN11_SYSTEM_CLEANER_V3/releases) | GUI, standalone script, checksums, and release notes. |
 
 ## Verify release downloads
 
